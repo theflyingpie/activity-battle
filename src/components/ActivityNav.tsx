@@ -1,0 +1,1 @@
+// Shows up once a friend is selected
